@@ -1,0 +1,6 @@
+{
+  "name": "光曜智慧配电房监测系统原型",
+  "description": "光伏电站配电房监测技改项目高保真交互原型平台，包含Web管理后台和移动微信小程序端，展示并网柜测温（有线PT100/无源无线混用）、电表数据、三相不平衡、功率因数、防孤岛及告警管理等核心配电房监控功能。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
